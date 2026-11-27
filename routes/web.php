@@ -13,9 +13,11 @@ use Inertia\Inertia;
 // http://localhost:8000
 
 // http://localhost:8000 + /
-Route::get('/', function () {
-    return Inertia::render('home');
-})->name('home.index');
+// Route::get('/', function () {
+//     return redirect('/posts');
+// })->name('home.index');
+
+Route::redirect('/', '/posts')->name('home.index');
 
 // http://localhost:8000/about
 Route::get('/about', function () {

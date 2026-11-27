@@ -25,12 +25,12 @@ export default function AppHeader() {
                                 <Link href={create()}>Add Post</Link>
                             </Button>
                         )}
-                        <AppHeaderLink href={home.index().url}>
+                        {/* <AppHeaderLink href={home.index().url}>
                             Home
                         </AppHeaderLink>
                         <AppHeaderLink href={about.index().url}>
                             About
-                        </AppHeaderLink>
+                        </AppHeaderLink> */}
                         <AppHeaderLink href={index().url}>Posts</AppHeaderLink>
 
                         <div>
